@@ -4,7 +4,8 @@ Aqui está um exemplo simples de um site de cursos de linguagem, utilizando HTML
 ### Código HTML (index.html)
 
 ```html
-<!DOCTYPE html>
+<!DOC```
+TYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
