@@ -1,121 +1,51 @@
-Welcome to the Site-de-cursos-de-linguagem- wiki!
-Aqui está um exemplo simples de um site de cursos de linguagem, utilizando HTML e CSS. O design é responsivo para tablets, então você pode visualizar melhor em uma tela menor.
-
-### Código HTML (index.html)
-
-```html
-<!DOC```
-TYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World of Languages</title>
     <link rel="stylesheet" href="styles.css">
-    <title>Curso de Linguagens</title>
 </head>
 <body>
     <header>
-        <h1>Aprenda uma Nova Linguagem</h1>
-        <nav>
-            <ul>
-                <li><a href="#cursos">Cursos</a></li>
-                <li><a href="#sobre">Sobre Nós</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+        <h1>World of Languages</h1>
+        <p>Aprenda 3 idiomas por apenas R$ 199,90!</p>
     </header>
+    <main>
+        <section id="idiomas">
+            <h2>Nossos Idiomas</h2>
+            <ul>
+                <li><a href="idioma.html?lang=ingles">Inglês</a> Que tal aprender inglês?</li> <p> Aqui você irá aprender na prática como aprender falar fluentemente <p/>
+                <li><a href="idioma.html?lang=espanhol">Espanhol</a></li>
+                <li><a href="idioma.html?lang=frances">Francês</a></li>
+                <li><a href="idioma.html?lang=alemao">Alemão</a></li>
+                <li><a href="idioma.html?lang=italiano">Italiano</a></li>
+                <li><a href="idioma.html?lang=portugues">Português</a></li>
+                <li><a href="idioma.html?lang=russo">Russo</a></li>
+                <li><a href="idioma.html?lang=chines">Chinês</a></li>
+                <li><a href="idioma.html?lang=japones">Japonês</a></li>
+                <li><a href="idioma.html?lang=arabe">Árabe</a></li>
+                <li><a href="idioma.html?lang=coreano">Coreano</a></li>
+                <li><a href="idioma.html?lang=hebraico">Hebraico</a></li>
+                <li><a href="idioma.html?lang=turco">Turco</a></li>
+                <li><a href="idioma.html?lang=hindu">Hindi</a></li>
+                <li><a href="idioma.html?lang=grego">Grego</a></li>
+                <li><a href="idioma.html?lang=latim">Latim</a></li>
+                <li><a href="idioma.html?lang=polones">Polonês</a></li>
+                <li><a href="idioma.html?lang=dinamarques">Dinamarquês</a></li>
+                <li><a href="idioma.html?lang=holandes">Holandês</a></li>
+                <li><a href="idioma.html?lang=swahili">Swahili</a></li>
+            </ul>
+        </section>
 
-    <section id="cursos">
-        <h2>Nossos Cursos</h2>
-        <div class="curso">
-            <h3>Curso de Python</h3>
-            <p>Aprenda a programar com Python, uma das linguagens mais populares do mundo.</p>
-        </div>
-        <div class="curso">
-            <h3>Curso de JavaScript</h3>
-            <p>Domine JavaScript e crie aplicações web dinâmicas.</p>
-        </div>
-        <div class="curso">
-            <h3>Curso de HTML e CSS</h3>
-            <p>Descubra como criar páginas web com HTML e CSS.</p>
-        </div>
-    </section>
-
-    <section id="sobre">
-        <h2>Sobre Nós</h2>
-        <p>Somos uma plataforma dedicada ao ensino de linguagens de programação, com cursos online e interativos.</p>
-    </section>
-
-    <section id="contato">
-        <h2>Contato</h2>
-        <p>Email: contato@cursosdelinguagem.com</p>
-    </section>
-
+        <section id="plano">
+            <h2>Plano Especial</h2>
+            <p>Escolha 3 idiomas por apenas R$ 199,90 e comece sua jornada linguística hoje!</p>
+            <button onclick="window.location.href='plan.html'">Adquirir Plano</button>
+        </section>
+    </main>
     <footer>
-        <p>&copy; 2023 Cursos de Linguagem. Todos os direitos reservados.</p>
+        <p>© 2024 World of Languages</p>
     </footer>
 </body>
 </html>
-```
-
-### Código CSS (styles.css)
-
-```css
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f4f4f4;
-}
-
-header {
-    background: #35424a;
-    color: #ffffff;
-    padding: 20px 0;
-    text-align: center;
-}
-
-nav ul {
-    list-style: none;
-    padding: 0;
-}
-
-nav ul li {
-    display: inline;
-    margin: 0 15px;
-}
-
-nav ul li a {
-    color: #ffffff;
-    text-decoration: none;
-}
-
-section {
-    padding: 20px;
-    margin: 20px;
-    background: #ffffff;
-    border-radius: 5px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.curso {
-    margin-bottom: 20px;
-}
-
-footer {
-    text-align: center;
-    padding: 20px 0;
-    background: #35424a;
-    color: #ffffff;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-}
-```
-
-### Como Usar
-1. Crie um arquivo chamado `index.html` e cole o código HTML acima.
-2. Crie um arquivo chamado `styles.css` e cole o código CSS acima.
-3. Abra o `index.html` em um navegador para visualizar o site.
-
-Esse exemplo fornece uma estrutura básica para um site de cursos de linguagem, com um layout simples e uma navegação fácil. Você pode expandir e personalizar conforme necessário!
